@@ -1,8 +1,6 @@
 # Build-It-Yourself
 Welcome to the challenge! We are giving you almost zero code (less than 8%). You and your team must read the mission briefs below and write the Python logic yourselves. You have 2 hours, a South African theme, and a strict "No-Merge" Git rule. Let’s see what you can build!
 
-
-```markdown
 # 🇿🇦 The 2-Hour SA Mini-Games: "Build It Yourself" Edition 🇿🇦
 
 Welcome to the challenge! We are giving you almost zero code (less than 8%). You and your team must read the mission briefs below and write the Python logic yourselves.
@@ -25,28 +23,20 @@ You have **2 hours**, a **South African theme**, and a strict **"No-Merge" Git r
 To avoid merge conflicts, Team A and Team B will **never** touch the same file.
 
 1. **Clone the repo:**
-   ```bash
-   git clone <your-repo-url>
-   ```
+   `git clone <your-repo-url>`
 
 2. **Team A:** 
-   ```bash
-   git checkout -b team-a-branch
-   ```
+   `git checkout -b team-a-branch`
    *(Only edit `team_a_game.py`)*
 
 3. **Team B:** 
-   ```bash
-   git checkout -b team-b-branch
-   ```
+   `git checkout -b team-b-branch`
    *(Only edit `team_b_game.py`)*
 
 4. **Push your work:**
-   ```bash
-   git add .
-   git commit -m "your commit message"
-   git push origin <your-branch>
-   ```
+   `git add .`
+   `git commit -m "your commit message"`
+   `git push origin <your-branch>`
 
 ---
 
@@ -74,7 +64,6 @@ print("🔌 Welcome to 'Eish, Stage 6!' - The Loadshedding Survival Game!")
 print("You have 4 hours of loadshedding ahead of you. Let's see if you survive.")
 
 # TODO: Step 1 - Set up your variables below!
-
 ```
 
 ### 📋 Your Step-by-Step Instructions
@@ -113,9 +102,3 @@ print("You have 4 hours of loadshedding ahead of you. Let's see if you survive."
 
 ---
 *Happy Coding! 🚀*
-```
-
-### Tips for your README:
-* **Copy & Paste:** Just click the "Copy" button on the top right of the code block above and paste it into your `README.md` file.
-* **Images:** If you want to make it even more engaging, you can add a banner image at the very top using `![Alt text](image-url)`.
-* **Links:** Don't forget to replace `<your-repo-url>` in the Git instructions with your actual GitHub repository link before the workshop starts!
