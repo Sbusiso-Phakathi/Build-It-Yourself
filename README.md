@@ -102,3 +102,61 @@ print("You have 4 hours of loadshedding ahead of you. Let's see if you survive."
 
 ---
 *Happy Coding! 🚀*
+
+
+
+## 🔵 TEAM B MISSION: "Spaza Shop Hustle"
+
+### 📄 Your Starter File (`team_b_game.py`)
+
+This is the **ONLY** code we are giving you. The rest is up to you!
+
+```python
+# team_b_game.py
+# ==========================================
+# 🔵 TEAM B: "Spaza Shop Hustle" Starter Code
+# ==========================================
+
+print("🛒 Welcome to the 'Spaza Shop Hustle' - Time to make some money!")
+print("The morning rush is about to begin. Let's see how much profit you can make.")
+
+# TODO: Step 1 - Set up your variables below!
+```
+
+### 📋 Your Step-by-Step Instructions
+
+**Step 1: Open the Till (Variables & Data Types)**
+- Create a variable for `cash_in_till` starting at `50.00` (Float).
+- Create a variable for `customers_served` starting at `0` (Integer).
+- Create a list called `stock` containing three items: `["bread", "maputi", "coke"]`.
+
+**Step 2: The Morning Rush (For Loop)**
+- Write a `for` loop that runs exactly 5 times (use `range(1, 6)`).
+- Inside the loop, print which customer number is walking in.
+
+**Step 3: What Do They Want? (If / Elif / Else)**
+- Inside the `for` loop, create a variable called `wanted_item`.
+- Hardcode it for now: Just set `wanted_item = "bread"` for the first 3 customers, and `wanted_item = "sweets"` for the last 2.
+- Use `input()` or just `print()` to show what the customer wants.
+- Write an `if/elif/else` block to check if the item is in the `stock` list.
+
+**Step 4: Make the Sale (Basic Operators & Booleans)**
+- If the item is in stock:
+  - Add `15.00` to `cash_in_till` using the `+=` operator.
+  - Add `1` to `customers_served`.
+  - Print a success message.
+- If the item is not in stock:
+  - Print an apology message (`"Sorry, we don't have that"`).
+
+**Step 5: Manager Checks the Till (Nested Conditionals)**
+- Inside the "item is in stock" `if` block, add a nested `if` statement.
+- Check if `cash_in_till` is greater than `100.00`.
+- If it is, print a special message: `"💰 We are making great profit today!"`
+
+**Step 6: Closing Time (Comparison Operators)**
+- **Outside** the `for` loop, write a final `if/elif/else` statement.
+- Compare `cash_in_till` to see if it's `> 100`, `> 50`, or `<= 50`.
+- Print a final message rating their day (Huge success / Not bad / Eish, we lost money).
+
+---
+*Happy Coding! 🚀*
