@@ -21,7 +21,10 @@ for customer_served in range(1, 6):
         print("In stock")
     else:
         print("Out of stock")
-    
+
+    if Available_stock == Available_stock in stock:
+        cash_in_till += 15.00 #not finalized continue tmr
+        print("Cash in the till is", cash_in_till)
 
     
 
